@@ -10,6 +10,7 @@ data/
 doc/out/
 public/dist/print/
 public/dist/dhtmlx_debug.js
+public/dist/patch/yasuggest.js
 public/templates/
 public/dynamic-settings.js
 src/templates/imgs

@@ -38,6 +38,8 @@ function beforeRamLoad($p) {
 function afterCommonLoad($p) {
   import('./orderFrmObj.js')
      .then(({orderFrmObj}) => orderFrmObj($p))
+     .then(() => import('./yasuggest.js'))
+     .then(({yasuggest}) => yasuggest($p))
   //   .then(() => import('./browserVersion.js'))
   //   .then(({browserVersion}) => browserVersion($p))
   //   .then(() => import('./defaultPartners.js'))
